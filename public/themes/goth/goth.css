@@ -4,10 +4,29 @@
    Loads when fantasy goth mode is enabled. I'm not sorry.
 =================================================== */
 
+/**
+* @license
+* MyFonts Webfont Build ID 461516
+*
+* The fonts listed in this notice are subject to the End User License
+* Agreement(s) entered into by the website owner. All other parties are
+* explicitly restricted from using the Licensed Webfonts(s).
+*
+* You may obtain a valid license from one of MyFonts official sites.
+* http://www.fonts.com
+* http://www.myfonts.com
+* http://www.linotype.com
+*
+*/
+
 /* 
    FONT
 =================================================== */
-@import url('https://fonts.cdnfonts.com/css/twilight.font');
+@font-face {
+  font-family: "LDTwylight";
+  src: url('/fonts/LDTwylight/font.woff2') format('woff2'), url('/fonts/LDTwylight/font.woff') format('woff');
+  font-display: swap;
+}
 
 
 /* 
@@ -84,14 +103,14 @@ main h1, main h2, main h3, main h4, main h5, main h6,
 article h1, article h2, article h3, article h4, article h5, article h6,
 .blog-content h1, .blog-content h2, .blog-content h3, .blog-content h4, .blog-content h5, .blog-content h6,
 .post-content h1, .post-content h2, .post-content h3, .post-content h4, .post-content h5, .post-content h6 {
-  font-family: 'Twilight', "Times New Roman", "Baskerville", serif !important;
+  font-family: 'LDTwylight', "Times New Roman", "Baskerville", serif !important;
   letter-spacing: 0.02em;
   color: var(--goth-purple); 
   text-shadow: 1px 1px 2px var(--goth-black)
 }
 
 .footer-columns h3 {
-  font-family: 'Twilight', "Times New Roman", "Baskerville", serif;
+  font-family: 'LDTwylight', "Times New Roman", "Baskerville", serif;
   color: var(--goth-white);
 }
 
